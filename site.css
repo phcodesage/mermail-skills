@@ -280,3 +280,13 @@ a:focus-visible .arrow-icon[data-direction="up-right"] {
     transform: none;
   }
 }
+
+/* Project theme */
+
+:root { --ink:#0f2e30; --paper:#f3fafa; --teal:#158F93; --teal-dark:#0f6e71; --teal-soft:#dff3f3; --orange:#158F93; --amber:#c9f3f1; --cyan:#bff0ef; --muted:#4a6466; --line:#cfe5e5; --surface:#ffffff; --shadow:0 18px 45px rgba(21,143,147,.16); }
+body, h1, h2, h3, .brand, .step b { font-family:"Inter", system-ui, sans-serif; }
+h1, h2 { letter-spacing:-.035em; }
+.hero { background:linear-gradient(140deg,#0f6e71 0%,#158F93 60%,#1fb3b8 120%); }
+.proj-logo { width:64px; height:64px; border-radius:16px; display:block; margin-bottom:20px; box-shadow:0 8px 20px rgba(0,0,0,.18); }
+.panel:nth-child(3n+1) { border-top-color:#158F93; } .panel:nth-child(3n+2) { border-top-color:#1fb3b8; } .panel:nth-child(3n+3) { border-top-color:#0f6e71; }
+.cta .button { background:#158F93; border-color:#158F93; }
